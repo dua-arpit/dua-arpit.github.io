@@ -396,7 +396,7 @@ def course_pages(prof):
 <main class="wrap course">
 <section class="head">
   <h1>{E(meta["title"])}</h1>
-  <p class="mute">{E(meta["summary"])}</p>
+  {f'<p class="mute">{E(meta["summary"])}</p>' if meta.get("summary") else ""}
 </section>
 <section><h2>Lectures</h2><ol class="lectures">{rows}</ol></section>
 </main>

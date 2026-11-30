@@ -1,3 +1,5 @@
-{"title": "Quantum algorithms: foundations to the frontier",
- "summary": "A graduate course in 35 lectures, from interference and phase estimation to quantum signal processing, cryptanalysis, Gibbs sampling and the search for new algorithms.",
- "group_size": 0}
+{
+ "title": "Quantum algorithms: foundations to the frontier",
+ "summary": "A graduate course on quantum algorithms, from the foundations to current research.",
+ "group_size": 0
+}

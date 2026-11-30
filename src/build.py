@@ -397,9 +397,6 @@ def course_pages(prof):
 <section class="head">
   <h1>{E(meta["title"])}</h1>
   <p class="mute">{E(meta["summary"])}</p>
-  <p class="mute">Course by {E(prof["name"])}. Each lecture is a self-contained HTML deck that works offline and opens in a new tab.
-  In a deck: Right arrow or Space goes to the next step, Left goes back, C opens the contents, F is full screen.
-  Use a current Chrome, Edge, Firefox or Safari.</p>
 </section>
 <section><h2>Lectures</h2><ol class="lectures">{rows}</ol></section>
 </main>

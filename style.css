@@ -139,6 +139,13 @@ input[type=search]:focus{border-color:var(--t)}
 .mono{width:200px;aspect-ratio:4/5;border-radius:10px;background:var(--zone);display:flex;align-items:center;justify-content:center;font-size:44px;color:var(--wire);letter-spacing:.02em}
 .members p{max-width:64ch}
 
+/* unlisted course pages */
+.lectures{counter-reset:none}
+.lectures li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--zone)}
+.lnum{color:var(--mute);font-size:14px}
+.lsize{color:var(--mute);font-size:13.5px}
+.course .head p{max-width:70ch}
+
 /* alumni */
 .alumni{margin-top:56px}
 .alumni-list li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:20px;align-items:center;padding:14px 0;border-top:1px solid var(--zone)}

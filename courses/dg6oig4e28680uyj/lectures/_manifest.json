@@ -1,0 +1,212 @@
+{
+ "1": {
+  "n": 1,
+  "title": "Interference and the three primitives",
+  "file": "01-interference-and-the-three-primitives.html",
+  "bytes": 2087975
+ },
+ "2": {
+  "n": 2,
+  "title": "Queries, complexity and evidence",
+  "file": "02-queries-complexity-and-evidence.html",
+  "bytes": 1453929
+ },
+ "3": {
+  "n": 3,
+  "title": "Fourier sampling over abelian groups",
+  "file": "03-fourier-sampling-over-abelian-groups.html",
+  "bytes": 3454743
+ },
+ "4": {
+  "n": 4,
+  "title": "Phase estimation and Shor",
+  "file": "04-phase-estimation-and-shor.html",
+  "bytes": 5614099
+ },
+ "5": {
+  "n": 5,
+  "title": "Two reflections at full power",
+  "file": "05-two-reflections-at-full-power.html",
+  "bytes": 4565404
+ },
+ "6": {
+  "n": 6,
+  "title": "Cryptographic assumptions and decoding three ways",
+  "file": "06-cryptographic-assumptions-and-decoding-three-ways.html",
+  "bytes": 2730218
+ },
+ "7": {
+  "n": 7,
+  "title": "Reversible arithmetic and the cost ladder",
+  "file": "07-reversible-arithmetic-and-the-cost-ladder.html",
+  "bytes": 1564915
+ },
+ "8": {
+  "n": 8,
+  "title": "Hidden subgroups beyond abelian",
+  "file": "08-hidden-subgroups-beyond-abelian.html",
+  "bytes": 2987538
+ },
+ "9": {
+  "n": 9,
+  "title": "Statistical mechanics, Markov chains and the gap",
+  "file": "09-statistical-mechanics-markov-chains-and-the-gap.html",
+  "bytes": 3155434
+ },
+ "10": {
+  "n": 10,
+  "title": "Walk separations and Monte Carlo speedups",
+  "file": "10-walk-separations-and-monte-carlo-speedups.html",
+  "bytes": 4774108
+ },
+ "11": {
+  "n": 11,
+  "title": "Hamiltonians and product formulas",
+  "file": "11-hamiltonians-and-product-formulas.html",
+  "bytes": 2962937
+ },
+ "12": {
+  "n": 12,
+  "title": "Block encoding, qubitization and QSP",
+  "file": "12-block-encoding-qubitization-and-qsp.html",
+  "bytes": 5628905
+ },
+ "13": {
+  "n": 13,
+  "title": "QSVT: one theorem, many algorithms",
+  "file": "13-qsvt-one-theorem-many-algorithms.html",
+  "bytes": 3697756
+ },
+ "14": {
+  "n": 14,
+  "title": "Energy estimation and chemistry cost",
+  "file": "14-energy-estimation-and-chemistry-cost.html",
+  "bytes": 2580076
+ },
+ "15": {
+  "n": 15,
+  "title": "Heuristics and their limits",
+  "file": "15-heuristics-and-their-limits.html",
+  "bytes": 2721219
+ },
+ "16": {
+  "n": 16,
+  "title": "Classical competitors",
+  "file": "16-classical-competitors.html",
+  "bytes": 2217539
+ },
+ "17": {
+  "n": 17,
+  "title": "Verifiable advantage",
+  "file": "17-verifiable-advantage.html",
+  "bytes": 1907696
+ },
+ "18": {
+  "n": 18,
+  "title": "Semester synthesis",
+  "file": "18-semester-synthesis.html",
+  "bytes": 1850884
+ },
+ "19": {
+  "n": 19,
+  "title": "Regev's reduction and DQI",
+  "file": "19-regev-s-reduction-and-dqi.html",
+  "bytes": 2779138
+ },
+ "20": {
+  "n": 20,
+  "title": "DQI: the 2025\u20132026 debate",
+  "file": "20-dqi-the-2025-2026-debate.html",
+  "bytes": 2176034
+ },
+ "21": {
+  "n": 21,
+  "title": "Quartic speedups",
+  "file": "21-quartic-speedups.html",
+  "bytes": 2610778
+ },
+ "22": {
+  "n": 22,
+  "title": "Factoring after Regev",
+  "file": "22-factoring-after-regev.html",
+  "bytes": 2847630
+ },
+ "23": {
+  "n": 23,
+  "title": "ECDLP 2026 and architecture co-design",
+  "file": "23-ecdlp-2026-and-architecture-co-design.html",
+  "bytes": 2802108
+ },
+ "24": {
+  "n": 24,
+  "title": "Symmetric cryptography and lattice claims",
+  "file": "24-symmetric-cryptography-and-lattice-claims.html",
+  "bytes": 1794779
+ },
+ "25": {
+  "n": 25,
+  "title": "Quantum Markov semigroups and Gibbs samplers",
+  "file": "25-quantum-markov-semigroups-and-gibbs-samplers.html",
+  "bytes": 6273316
+ },
+ "26": {
+  "n": 26,
+  "title": "Mixing proofs and their limits",
+  "file": "26-mixing-proofs-and-their-limits.html",
+  "bytes": 5671642
+ },
+ "27": {
+  "n": 27,
+  "title": "Dissipative ground states, local minima and traces",
+  "file": "27-dissipative-ground-states-local-minima-and-traces.html",
+  "bytes": 3099961
+ },
+ "28": {
+  "n": 28,
+  "title": "Embedding classical dynamics",
+  "file": "28-embedding-classical-dynamics.html",
+  "bytes": 4775283
+ },
+ "29": {
+  "n": 29,
+  "title": "Chemistry and materials at 2025\u20132026 cost",
+  "file": "29-chemistry-and-materials-at-2025-2026-cost.html",
+  "bytes": 2396403
+ },
+ "30": {
+  "n": 30,
+  "title": "OTOCs, Quantum Echoes and judging claims",
+  "file": "30-otocs-quantum-echoes-and-judging-claims.html",
+  "bytes": 2133498
+ },
+ "31": {
+  "n": 31,
+  "title": "Learning as a quantum resource",
+  "file": "31-learning-as-a-quantum-resource.html",
+  "bytes": 2450184
+ },
+ "32": {
+  "n": 32,
+  "title": "Finding new algorithms",
+  "file": "32-finding-new-algorithms.html",
+  "bytes": 2332712
+ },
+ "33": {
+  "n": 33,
+  "title": "Early-fault-tolerant co-design and tools",
+  "file": "33-early-fault-tolerant-co-design-and-tools.html",
+  "bytes": 5078335
+ },
+ "34": {
+  "n": 34,
+  "title": "Application map and open problems",
+  "file": "34-application-map-and-open-problems.html",
+  "bytes": 2398359
+ },
+ "35": {
+  "n": 35,
+  "title": "Final project",
+  "file": "35-final-project.html",
+  "bytes": 1920269
+ }
+}

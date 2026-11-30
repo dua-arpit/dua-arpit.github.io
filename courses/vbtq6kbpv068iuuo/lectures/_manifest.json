@@ -1,0 +1,338 @@
+{
+ "1": {
+  "n": 1,
+  "title": "Noise and the First Codes",
+  "file": "01-noise-and-the-first-codes.html",
+  "bytes": 5890046
+ },
+ "2": {
+  "n": 2,
+  "title": "Conditions for Quantum Error Correction",
+  "file": "02-conditions-for-quantum-error-correction.html",
+  "bytes": 5707165
+ },
+ "3": {
+  "n": 3,
+  "title": "The Stabilizer Formalism",
+  "file": "03-the-stabilizer-formalism.html",
+  "bytes": 5922034
+ },
+ "4": {
+  "n": 4,
+  "title": "CSS Codes and the Steane Code",
+  "file": "04-css-codes-and-the-steane-code.html",
+  "bytes": 5920784
+ },
+ "5": {
+  "n": 5,
+  "title": "Bounds on Quantum Code Parameters",
+  "file": "05-bounds-on-quantum-code-parameters.html",
+  "bytes": 5923438
+ },
+ "6": {
+  "n": 6,
+  "title": "Classical Coding Toolkit",
+  "file": "06-classical-coding-toolkit.html",
+  "bytes": 5828822
+ },
+ "7": {
+  "n": 7,
+  "title": "Chain Complexes and Homology",
+  "file": "07-chain-complexes-and-homology.html",
+  "bytes": 6066361
+ },
+ "8": {
+  "n": 8,
+  "title": "Toric Code and Anyons",
+  "file": "08-toric-code-and-anyons.html",
+  "bytes": 5917043
+ },
+ "9": {
+  "n": 9,
+  "title": "Surface Code Circuits",
+  "file": "09-surface-code-circuits.html",
+  "bytes": 5378066
+ },
+ "10": {
+  "n": 10,
+  "title": "Color Codes",
+  "file": "10-color-codes.html",
+  "bytes": 5674319
+ },
+ "11": {
+  "n": 11,
+  "title": "Subsystem Codes, Gauge Fixing",
+  "file": "11-subsystem-codes-gauge-fixing.html",
+  "bytes": 6059749
+ },
+ "12": {
+  "n": 12,
+  "title": "Limits of Local Codes",
+  "file": "12-limits-of-local-codes.html",
+  "bytes": 6098663
+ },
+ "13": {
+  "n": 13,
+  "title": "Fault-Tolerant Syndrome Extraction",
+  "file": "13-fault-tolerant-syndrome-extraction.html",
+  "bytes": 5467345
+ },
+ "14": {
+  "n": 14,
+  "title": "Threshold by Concatenation",
+  "file": "14-threshold-by-concatenation.html",
+  "bytes": 5968768
+ },
+ "15": {
+  "n": 15,
+  "title": "Noise Models and Metrics",
+  "file": "15-noise-models-and-metrics.html",
+  "bytes": 5970031
+ },
+ "16": {
+  "n": 16,
+  "title": "Circuits as Codes",
+  "file": "16-circuits-as-codes.html",
+  "bytes": 5286284
+ },
+ "17": {
+  "n": 17,
+  "title": "Measurement-Based Fault Tolerance",
+  "file": "17-measurement-based-fault-tolerance.html",
+  "bytes": 5798854
+ },
+ "18": {
+  "n": 18,
+  "title": "The Decoding Problem",
+  "file": "18-the-decoding-problem.html",
+  "bytes": 5955182
+ },
+ "19": {
+  "n": 19,
+  "title": "Matching Decoders",
+  "file": "19-matching-decoders.html",
+  "bytes": 3408726
+ },
+ "20": {
+  "n": 20,
+  "title": "Union-Find and Erasures",
+  "file": "20-union-find-and-erasures.html",
+  "bytes": 3678438
+ },
+ "21": {
+  "n": 21,
+  "title": "Decoders Beyond Matching",
+  "file": "21-decoders-beyond-matching.html",
+  "bytes": 3860761
+ },
+ "22": {
+  "n": 22,
+  "title": "BP and OSD Decoding",
+  "file": "22-bp-and-osd-decoding.html",
+  "bytes": 3934671
+ },
+ "23": {
+  "n": 23,
+  "title": "Real-Time Decoding",
+  "file": "23-real-time-decoding.html",
+  "bytes": 3786199
+ },
+ "24": {
+  "n": 24,
+  "title": "Transversal Gates and Teleportation",
+  "file": "24-transversal-gates-and-teleportation.html",
+  "bytes": 4223550
+ },
+ "25": {
+  "n": 25,
+  "title": "Lattice Surgery Compilation",
+  "file": "25-lattice-surgery-compilation.html",
+  "bytes": 3942051
+ },
+ "26": {
+  "n": 26,
+  "title": "Limits of Transversal Gates",
+  "file": "26-limits-of-transversal-gates.html",
+  "bytes": 3823059
+ },
+ "27": {
+  "n": 27,
+  "title": "Magic State Synthesis",
+  "file": "27-magic-state-synthesis.html",
+  "bytes": 4340416
+ },
+ "28": {
+  "n": 28,
+  "title": "Hardware-Aware QEC",
+  "file": "28-hardware-aware-qec.html",
+  "bytes": 4080407
+ },
+ "29": {
+  "n": 29,
+  "title": "Expander Codes, Constant Overhead",
+  "file": "29-expander-codes-constant-overhead.html",
+  "bytes": 4213319
+ },
+ "30": {
+  "n": 30,
+  "title": "Twisted Product Codes",
+  "file": "30-twisted-product-codes.html",
+  "bytes": 4510472
+ },
+ "31": {
+  "n": 31,
+  "title": "Good qLDPC Codes",
+  "file": "31-good-qldpc-codes.html",
+  "bytes": 4296035
+ },
+ "32": {
+  "n": 32,
+  "title": "Algebraic qLDPC Families",
+  "file": "32-algebraic-qldpc-families.html",
+  "bytes": 4077999
+ },
+ "33": {
+  "n": 33,
+  "title": "Near-Capacity Codes",
+  "file": "33-near-capacity-codes.html",
+  "bytes": 3924890
+ },
+ "34": {
+  "n": 34,
+  "title": "Layouts and Nonlocality",
+  "file": "34-layouts-and-nonlocality.html",
+  "bytes": 4497233
+ },
+ "35": {
+  "n": 35,
+  "title": "Floquet and Dynamical Codes",
+  "file": "35-floquet-and-dynamical-codes.html",
+  "bytes": 3836316
+ },
+ "36": {
+  "n": 36,
+  "title": "Single Shot and ZX",
+  "file": "36-single-shot-and-zx.html",
+  "bytes": 3716438
+ },
+ "37": {
+  "n": 37,
+  "title": "qLDPC Decoders and Hardware",
+  "file": "37-qldpc-decoders-and-hardware.html",
+  "bytes": 3550979
+ },
+ "38": {
+  "n": 38,
+  "title": "Neural Decoders",
+  "file": "38-neural-decoders.html",
+  "bytes": 5684694
+ },
+ "39": {
+  "n": 39,
+  "title": "Learning Noise from Syndromes",
+  "file": "39-learning-noise-from-syndromes.html",
+  "bytes": 5715474
+ },
+ "40": {
+  "n": 40,
+  "title": "Drift and Calibration",
+  "file": "40-drift-and-calibration.html",
+  "bytes": 5932248
+ },
+ "41": {
+  "n": 41,
+  "title": "Machine Search, Exact Checks",
+  "file": "41-machine-search-exact-checks.html",
+  "bytes": 5544267
+ },
+ "42": {
+  "n": 42,
+  "title": "Correlated Decoding",
+  "file": "42-correlated-decoding.html",
+  "bytes": 5121647
+ },
+ "43": {
+  "n": 43,
+  "title": "Gates From Symmetries",
+  "file": "43-gates-from-symmetries.html",
+  "bytes": 6052162
+ },
+ "44": {
+  "n": 44,
+  "title": "qLDPC Surgery I",
+  "file": "44-qldpc-surgery-i.html",
+  "bytes": 5784466
+ },
+ "45": {
+  "n": 45,
+  "title": "Gauging Logical Measurement",
+  "file": "45-gauging-logical-measurement.html",
+  "bytes": 6080188
+ },
+ "46": {
+  "n": 46,
+  "title": "Fast Parallel Logic",
+  "file": "46-fast-parallel-logic.html",
+  "bytes": 5366709
+ },
+ "47": {
+  "n": 47,
+  "title": "qLDPC Architectures",
+  "file": "47-qldpc-architectures.html",
+  "bytes": 5254794
+ },
+ "48": {
+  "n": 48,
+  "title": "Distillation Codes",
+  "file": "48-distillation-codes.html",
+  "bytes": 5353553
+ },
+ "49": {
+  "n": 49,
+  "title": "Factories in Practice",
+  "file": "49-factories-in-practice.html",
+  "bytes": 5103540
+ },
+ "50": {
+  "n": 50,
+  "title": "Magic State Cultivation",
+  "file": "50-magic-state-cultivation.html",
+  "bytes": 4878312
+ },
+ "51": {
+  "n": 51,
+  "title": "Constant Overhead Distillation",
+  "file": "51-constant-overhead-distillation.html",
+  "bytes": 4997450
+ },
+ "52": {
+  "n": 52,
+  "title": "CSS-T Codes",
+  "file": "52-css-t-codes.html",
+  "bytes": 4890800
+ },
+ "53": {
+  "n": 53,
+  "title": "Non-Clifford Code Gates",
+  "file": "53-non-clifford-code-gates.html",
+  "bytes": 4847858
+ },
+ "54": {
+  "n": 54,
+  "title": "The Limits Again",
+  "file": "54-the-limits-again.html",
+  "bytes": 4737596
+ },
+ "55": {
+  "n": 55,
+  "title": "QEC Experiments",
+  "file": "55-qec-experiments.html",
+  "bytes": 4829224
+ },
+ "56": {
+  "n": 56,
+  "title": "Resource Estimates",
+  "file": "56-resource-estimates.html",
+  "bytes": 4771191
+ }
+}

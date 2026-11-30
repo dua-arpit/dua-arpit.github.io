@@ -370,6 +370,44 @@ def not_found(prof):
                 '<p class="mute">This page does not exist. Go to the <a href="/">home page</a>.</p></section>', prof)
 
 
+
+# ----------------------------------------------------------------------------- unlisted course pages
+def course_pages(prof):
+    """Write courses/<token>/index.html for every course folder. These pages are not linked from the site."""
+    import json
+    for cdir in sorted((ROOT / "courses").glob("*/")):
+        meta_f, man_f = cdir / "course.json", cdir / "lectures" / "_manifest.json"
+        if not (meta_f.exists() and man_f.exists()):
+            continue
+        meta = json.loads(meta_f.read_text(encoding="utf-8"))
+        lec = sorted(json.loads(man_f.read_text(encoding="utf-8")).values(), key=lambda v: v["n"])
+        rows = "".join(
+            f'<li><span class="lnum">{v["n"]:02d}</span><a href="lectures/{E(v["file"])}" target="_blank" rel="noopener">{E(v["title"])}</a>'
+            f'<span class="lsize">{v["bytes"] / 1e6:.1f} MB</span></li>' for v in lec)
+        html_ = f"""<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>{E(meta["title"])} · {E(prof["name"])}</title>
+<link rel="stylesheet" href="/style.css">
+</head><body>
+<header class="top"><div class="wrap"><a class="name" href="/">{E(prof["name"])}</a></div></header>
+<main class="wrap course">
+<section class="head">
+  <h1>{E(meta["title"])}</h1>
+  <p class="mute">{E(meta["summary"])}</p>
+  <p class="mute">Course by {E(prof["name"])}. Each lecture is a self-contained HTML deck that works offline and opens in a new tab.
+  In a deck: Right arrow or Space goes to the next step, Left goes back, C opens the contents, F is full screen.
+  Use a current Chrome, Edge, Firefox or Safari.</p>
+</section>
+<section><h2>Lectures</h2><ol class="lectures">{rows}</ol></section>
+</main>
+<footer class="wrap"><span>© {dt.date.today().year} {E(prof["name"])}</span><span>Shared by link only</span></footer>
+</body></html>
+"""
+        (cdir / "index.html").write_text(html_, encoding="utf-8")
+
 # ----------------------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser()
@@ -400,7 +438,8 @@ def main():
         write(f"{old}/index.html", f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={target}">'
                                    f'<link rel="canonical" href="{target}"><a href="{target}">moved</a>')
     write(".nojekyll", "")
-    write("robots.txt", "User-agent: *\nDisallow: /files/\nAllow: /\n")
+    write("robots.txt", "User-agent: *\nDisallow: /files/\nDisallow: /courses/\nAllow: /\n")
+    course_pages(prof)
     shutil.copy(SRC / "style.css", out / "style.css")
     shutil.copytree(SRC / "fonts", out / "assets" / "fonts")
     shutil.copytree(SRC / "img", out / "assets" / "img")

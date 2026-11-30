@@ -400,7 +400,7 @@ def main():
         write(f"{old}/index.html", f'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url={target}">'
                                    f'<link rel="canonical" href="{target}"><a href="{target}">moved</a>')
     write(".nojekyll", "")
-    write("robots.txt", "User-agent: *\nAllow: /\n")
+    write("robots.txt", "User-agent: *\nDisallow: /files/\nAllow: /\n")
     shutil.copy(SRC / "style.css", out / "style.css")
     shutil.copytree(SRC / "fonts", out / "assets" / "fonts")
     shutil.copytree(SRC / "img", out / "assets" / "img")
